@@ -1,0 +1,1542 @@
+2026-03-10 21:07:38,996 | INFO | Starting login process
+2026-03-10 21:07:38,998 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:07:41,615 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:07:42,071 | INFO | Starting login process
+2026-03-10 21:07:42,071 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:07:42,149 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:07:42,287 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:07:42,443 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:07:42,458 | INFO | Starting login process
+2026-03-10 21:07:42,458 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:07:43,121 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:07:43,306 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:07:43,313 | INFO | Adding product to cart
+2026-03-10 21:07:43,331 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:07:43,434 | INFO | Product added to cart
+2026-03-10 21:07:43,968 | INFO | Adding product to cart
+2026-03-10 21:07:43,991 | INFO | Clicking checkout button
+2026-03-10 21:07:44,040 | INFO | Checkout button clicked
+2026-03-10 21:07:44,050 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:07:44,094 | INFO | Product added to cart
+2026-03-10 21:07:44,212 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:07:44,565 | INFO | Filling shipping details
+2026-03-10 21:07:44,565 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:07:44,639 | INFO | Clicking checkout button
+2026-03-10 21:07:44,664 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:07:44,674 | INFO | Checkout button clicked
+2026-03-10 21:07:44,756 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:07:44,820 | INFO | Adding product to cart
+2026-03-10 21:07:44,834 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:07:44,911 | INFO | Product added to cart
+2026-03-10 21:07:44,930 | INFO | Typing '521187' in ('id', 'postCodeInput')
+2026-03-10 21:07:45,042 | INFO | Submitting shipping details
+2026-03-10 21:07:45,043 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:07:45,196 | INFO | Filling shipping details
+2026-03-10 21:07:45,196 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:07:45,273 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:07:45,346 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:07:45,418 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:07:45,478 | INFO | Clicking checkout button
+2026-03-10 21:07:45,494 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:07:45,507 | INFO | Checkout button clicked
+2026-03-10 21:07:45,575 | INFO | Submitting shipping details
+2026-03-10 21:07:45,575 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:07:45,668 | INFO | Downloading invoice PDF
+2026-03-10 21:07:45,668 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:07:45,743 | INFO | Clicking continue shopping
+2026-03-10 21:07:45,743 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:07:45,861 | INFO | Attempting to logout
+2026-03-10 21:07:45,861 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:07:45,996 | INFO | Logout successful
+2026-03-10 21:07:46,031 | INFO | Filling shipping details
+2026-03-10 21:07:46,031 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:07:46,156 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:07:46,194 | INFO | Downloading invoice PDF
+2026-03-10 21:07:46,194 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:07:46,261 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:07:46,301 | INFO | Clicking continue shopping
+2026-03-10 21:07:46,301 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:07:46,391 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:07:46,510 | INFO | Attempting to logout
+2026-03-10 21:07:46,510 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:07:46,524 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:07:46,638 | INFO | Submitting shipping details
+2026-03-10 21:07:46,638 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:07:46,672 | INFO | Logout successful
+2026-03-10 21:07:47,806 | INFO | Downloading invoice PDF
+2026-03-10 21:07:47,806 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:07:47,858 | INFO | Clicking continue shopping
+2026-03-10 21:07:47,858 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:07:47,961 | INFO | Attempting to logout
+2026-03-10 21:07:47,961 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:07:48,059 | INFO | Logout successful
+2026-03-10 21:08:30,264 | INFO | Starting login process
+2026-03-10 21:08:30,264 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:08:30,314 | INFO | Starting login process
+2026-03-10 21:08:30,314 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:08:30,340 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:08:30,341 | INFO | Starting login process
+2026-03-10 21:08:30,341 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:08:30,400 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:08:30,426 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:08:30,915 | ERROR | Login failed: name 'usernam' is not defined
+2026-03-10 21:08:31,000 | ERROR | Login failed: name 'usernam' is not defined
+2026-03-10 21:08:31,055 | ERROR | Login failed: name 'usernam' is not defined
+2026-03-10 21:10:05,499 | INFO | Starting login process
+2026-03-10 21:10:05,499 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:10:05,574 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:10:05,811 | INFO | Starting login process
+2026-03-10 21:10:05,811 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:10:05,892 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:10:06,045 | INFO | Starting login process
+2026-03-10 21:10:06,045 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:10:06,122 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:10:06,257 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:10:06,408 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:10:06,635 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:10:06,786 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:10:06,831 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:10:06,967 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:10:07,038 | INFO | Adding product to cart
+2026-03-10 21:10:07,123 | INFO | Product added to cart
+2026-03-10 21:10:07,390 | INFO | Adding product to cart
+2026-03-10 21:10:07,473 | INFO | Product added to cart
+2026-03-10 21:10:07,557 | INFO | Adding product to cart
+2026-03-10 21:10:07,687 | INFO | Product added to cart
+2026-03-10 21:10:07,696 | INFO | Clicking checkout button
+2026-03-10 21:10:07,737 | INFO | Checkout button clicked
+2026-03-10 21:10:08,025 | INFO | Clicking checkout button
+2026-03-10 21:10:08,054 | INFO | Checkout button clicked
+2026-03-10 21:10:08,261 | INFO | Clicking checkout button
+2026-03-10 21:10:08,262 | INFO | Filling shipping details
+2026-03-10 21:10:08,262 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:10:08,286 | INFO | Checkout button clicked
+2026-03-10 21:10:08,349 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:10:08,409 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:10:08,472 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:10:08,540 | INFO | Typing '521187' in ('id', 'postCodeInput')
+2026-03-10 21:10:08,577 | INFO | Filling shipping details
+2026-03-10 21:10:08,577 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:10:08,628 | INFO | Submitting shipping details
+2026-03-10 21:10:08,628 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:10:08,671 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:10:08,741 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:10:08,811 | INFO | Filling shipping details
+2026-03-10 21:10:08,811 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:10:08,812 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:10:08,880 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:10:08,895 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:10:08,960 | INFO | Submitting shipping details
+2026-03-10 21:10:08,960 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:10:08,971 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:10:09,056 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:10:09,119 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:10:09,194 | INFO | Submitting shipping details
+2026-03-10 21:10:09,194 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:10:09,231 | INFO | Downloading invoice PDF
+2026-03-10 21:10:09,231 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:10:09,304 | INFO | Clicking continue shopping
+2026-03-10 21:10:09,304 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:10:09,449 | INFO | Attempting to logout
+2026-03-10 21:10:09,449 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:10:09,555 | INFO | Downloading invoice PDF
+2026-03-10 21:10:09,555 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:10:09,600 | INFO | Logout successful
+2026-03-10 21:10:09,689 | INFO | Clicking continue shopping
+2026-03-10 21:10:09,689 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:10:09,836 | INFO | Downloading invoice PDF
+2026-03-10 21:10:09,837 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:10:09,987 | INFO | Clicking continue shopping
+2026-03-10 21:10:09,987 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:10:10,030 | INFO | Attempting to logout
+2026-03-10 21:10:10,030 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:10:10,190 | INFO | Logout successful
+2026-03-10 21:10:10,312 | INFO | Attempting to logout
+2026-03-10 21:10:10,312 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:10:10,456 | INFO | Logout successful
+2026-03-10 21:11:35,037 | INFO | Starting login process
+2026-03-10 21:11:35,038 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:11:35,121 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:11:35,209 | INFO | Starting login process
+2026-03-10 21:11:35,210 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:11:35,287 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:11:35,790 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:11:36,038 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:11:36,115 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:11:36,254 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:11:36,675 | INFO | Adding product to cart
+2026-03-10 21:11:36,766 | INFO | Product added to cart
+2026-03-10 21:11:36,835 | INFO | Adding product to cart
+2026-03-10 21:11:36,926 | INFO | Product added to cart
+2026-03-10 21:11:37,310 | INFO | Clicking checkout button
+2026-03-10 21:11:37,331 | INFO | Checkout button clicked
+2026-03-10 21:11:37,489 | INFO | Clicking checkout button
+2026-03-10 21:11:37,511 | INFO | Checkout button clicked
+2026-03-10 21:11:37,848 | INFO | Filling shipping details
+2026-03-10 21:11:37,848 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:11:37,937 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:11:38,001 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:11:38,032 | INFO | Filling shipping details
+2026-03-10 21:11:38,032 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:11:38,076 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:11:38,128 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:11:38,155 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:11:38,213 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:11:38,243 | INFO | Submitting shipping details
+2026-03-10 21:11:38,243 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:11:38,312 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:11:38,388 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:11:38,456 | INFO | Submitting shipping details
+2026-03-10 21:11:38,456 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:11:39,363 | INFO | Downloading invoice PDF
+2026-03-10 21:11:39,363 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:11:39,422 | INFO | Clicking continue shopping
+2026-03-10 21:11:39,422 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:11:39,497 | INFO | Attempting to logout
+2026-03-10 21:11:39,497 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:11:39,557 | INFO | Downloading invoice PDF
+2026-03-10 21:11:39,558 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:11:39,608 | INFO | Logout successful
+2026-03-10 21:11:39,661 | INFO | Clicking continue shopping
+2026-03-10 21:11:39,661 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:11:39,818 | INFO | Attempting to logout
+2026-03-10 21:11:39,818 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:11:39,958 | INFO | Logout successful
+2026-03-10 21:17:06,888 | INFO | Starting login process
+2026-03-10 21:17:06,888 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:17:06,910 | INFO | Starting login process
+2026-03-10 21:17:06,910 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:17:07,026 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:17:07,033 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:17:07,083 | INFO | Starting login process
+2026-03-10 21:17:07,083 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:17:07,217 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:17:07,709 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:17:07,719 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:17:07,863 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:17:07,892 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:17:07,931 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:17:08,068 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:17:08,517 | INFO | Adding product to cart
+2026-03-10 21:17:08,545 | INFO | Adding product to cart
+2026-03-10 21:17:08,650 | INFO | Adding product to cart
+2026-03-10 21:17:08,662 | INFO | Product added to cart
+2026-03-10 21:17:08,663 | INFO | Product added to cart
+2026-03-10 21:17:08,745 | INFO | Product added to cart
+2026-03-10 21:17:09,263 | INFO | Clicking checkout button
+2026-03-10 21:17:09,265 | INFO | Clicking checkout button
+2026-03-10 21:17:09,288 | INFO | Checkout button clicked
+2026-03-10 21:17:09,292 | INFO | Clicking checkout button
+2026-03-10 21:17:09,294 | INFO | Checkout button clicked
+2026-03-10 21:17:09,324 | INFO | Checkout button clicked
+2026-03-10 21:17:09,809 | INFO | Filling shipping details
+2026-03-10 21:17:09,809 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:17:09,817 | INFO | Filling shipping details
+2026-03-10 21:17:09,817 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:17:09,846 | INFO | Filling shipping details
+2026-03-10 21:17:09,846 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:17:09,924 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:17:09,952 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:17:10,009 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:17:10,022 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:17:10,078 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:17:10,173 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 21:17:10,183 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:17:10,216 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:17:10,286 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 21:17:10,298 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:17:10,323 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:17:10,398 | INFO | Submitting shipping details
+2026-03-10 21:17:10,398 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:17:10,413 | INFO | Submitting shipping details
+2026-03-10 21:17:10,413 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:17:10,438 | INFO | Submitting shipping details
+2026-03-10 21:17:10,438 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:17:11,056 | INFO | Downloading invoice PDF
+2026-03-10 21:17:11,056 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:17:11,073 | INFO | Downloading invoice PDF
+2026-03-10 21:17:11,073 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:17:11,132 | INFO | Clicking continue shopping
+2026-03-10 21:17:11,132 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:17:11,147 | INFO | Clicking continue shopping
+2026-03-10 21:17:11,147 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:17:11,321 | INFO | Attempting to logout
+2026-03-10 21:17:11,322 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:17:11,479 | INFO | Attempting to logout
+2026-03-10 21:17:11,479 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:17:11,577 | INFO | Downloading invoice PDF
+2026-03-10 21:17:11,577 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:17:11,654 | INFO | Logout successful
+2026-03-10 21:17:11,708 | INFO | Logout successful
+2026-03-10 21:17:11,771 | INFO | Clicking continue shopping
+2026-03-10 21:17:11,771 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:17:12,061 | INFO | Attempting to logout
+2026-03-10 21:17:12,061 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 21:17:12,256 | INFO | Logout successful
+2026-03-10 21:46:41,889 | INFO | Starting login process
+2026-03-10 21:46:41,891 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:46:42,055 | INFO | Starting login process
+2026-03-10 21:46:42,055 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:46:42,209 | INFO | Starting login process
+2026-03-10 21:46:42,209 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:46:42,311 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:46:42,329 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:46:42,378 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:46:43,049 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:46:43,087 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:46:43,126 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:46:43,223 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:46:43,273 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:46:43,300 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:48:05,932 | INFO | Starting login process
+2026-03-10 21:48:05,932 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:48:06,059 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:48:06,094 | INFO | Starting login process
+2026-03-10 21:48:06,095 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:48:06,220 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:48:06,240 | INFO | Starting login process
+2026-03-10 21:48:06,240 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:48:06,376 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:48:06,816 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:48:07,008 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:48:07,102 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:48:07,274 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:48:07,283 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:48:07,283 | INFO | Adding product to cart
+2026-03-10 21:48:07,372 | INFO | Adding product to cart
+2026-03-10 21:48:07,497 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:48:07,619 | INFO | Adding product to cart
+2026-03-10 21:48:07,941 | INFO | Product added to cart
+2026-03-10 21:48:08,003 | INFO | Product added to cart
+2026-03-10 21:48:08,250 | INFO | Product added to cart
+2026-03-10 21:48:08,541 | INFO | Clicking checkout button
+2026-03-10 21:48:08,588 | INFO | Checkout button clicked
+2026-03-10 21:48:08,611 | INFO | Clicking checkout button
+2026-03-10 21:48:08,650 | INFO | Checkout button clicked
+2026-03-10 21:48:08,822 | INFO | Clicking checkout button
+2026-03-10 21:48:08,874 | INFO | Checkout button clicked
+2026-03-10 21:48:09,126 | INFO | Filling shipping details
+2026-03-10 21:48:09,126 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:48:09,202 | INFO | Filling shipping details
+2026-03-10 21:48:09,202 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:48:09,273 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:48:09,349 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:48:09,386 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:48:09,409 | INFO | Filling shipping details
+2026-03-10 21:48:09,409 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:48:09,470 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:48:09,524 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:48:09,567 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:48:09,606 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 21:48:09,654 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:48:09,683 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:48:09,737 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 21:48:09,784 | INFO | Submitting shipping details
+2026-03-10 21:48:09,784 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:48:09,815 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:48:09,863 | INFO | Submitting shipping details
+2026-03-10 21:48:09,863 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:48:09,957 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:48:10,078 | INFO | Submitting shipping details
+2026-03-10 21:48:10,078 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:48:10,444 | INFO | Downloading invoice PDF
+2026-03-10 21:48:10,444 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:48:10,503 | INFO | Downloading invoice PDF
+2026-03-10 21:48:10,503 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:48:10,558 | INFO | Clicking continue shopping
+2026-03-10 21:48:10,558 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:48:10,619 | INFO | Clicking continue shopping
+2026-03-10 21:48:10,619 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:48:11,250 | INFO | Downloading invoice PDF
+2026-03-10 21:48:11,251 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:48:11,410 | INFO | Clicking continue shopping
+2026-03-10 21:48:11,410 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:51:53,943 | INFO | Starting login process
+2026-03-10 21:51:53,944 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:51:54,094 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:51:54,236 | INFO | Starting login process
+2026-03-10 21:51:54,236 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:51:54,310 | INFO | Starting login process
+2026-03-10 21:51:54,310 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:51:54,385 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:51:54,454 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:51:54,966 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:51:55,152 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:51:55,202 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:51:55,205 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:51:55,331 | INFO | Adding product to cart
+2026-03-10 21:51:55,377 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:51:55,432 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:51:55,483 | INFO | Adding product to cart
+2026-03-10 21:51:55,543 | INFO | Adding product to cart
+2026-03-10 21:51:55,995 | INFO | Product added to cart
+2026-03-10 21:51:56,137 | INFO | Product added to cart
+2026-03-10 21:51:56,178 | INFO | Product added to cart
+2026-03-10 21:51:56,569 | INFO | Clicking checkout button
+2026-03-10 21:51:56,616 | INFO | Checkout button clicked
+2026-03-10 21:51:56,717 | INFO | Clicking checkout button
+2026-03-10 21:51:56,745 | INFO | Clicking checkout button
+2026-03-10 21:51:56,761 | INFO | Checkout button clicked
+2026-03-10 21:51:56,789 | INFO | Checkout button clicked
+2026-03-10 21:51:57,151 | INFO | Filling shipping details
+2026-03-10 21:51:57,151 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:51:57,298 | INFO | Filling shipping details
+2026-03-10 21:51:57,298 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:51:57,322 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:51:57,323 | INFO | Filling shipping details
+2026-03-10 21:51:57,323 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:51:57,446 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:51:57,447 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:51:57,471 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:51:57,567 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:51:57,581 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:51:57,592 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:51:57,708 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:51:57,710 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:51:57,742 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 21:51:57,840 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:51:57,840 | INFO | Submitting shipping details
+2026-03-10 21:51:57,840 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:51:57,864 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 21:51:57,969 | INFO | Submitting shipping details
+2026-03-10 21:51:57,970 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:51:58,003 | INFO | Submitting shipping details
+2026-03-10 21:51:58,003 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:51:58,528 | INFO | Downloading invoice PDF
+2026-03-10 21:51:58,528 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:51:58,632 | INFO | Downloading invoice PDF
+2026-03-10 21:51:58,632 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:51:58,668 | INFO | Downloading invoice PDF
+2026-03-10 21:51:58,669 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:51:58,683 | INFO | Clicking continue shopping
+2026-03-10 21:51:58,684 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:51:58,777 | INFO | Clicking continue shopping
+2026-03-10 21:51:58,778 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:51:58,791 | INFO | Clicking continue shopping
+2026-03-10 21:51:58,791 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:51:58,894 | INFO | Clicking Back Home button
+2026-03-10 21:51:58,894 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:51:59,064 | INFO | Clicking Back Home button
+2026-03-10 21:51:59,064 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:51:59,415 | INFO | Clicking Back Home button
+2026-03-10 21:51:59,416 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:52:14,253 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xd1c20a
+	0xd1c4ab
+	0xd5de32
+	0xd3ea84
+	0xd5b621
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:52:14,253 | ERROR | Failed to click Back Home: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xd1c20a
+	0xd1c4ab
+	0xd5de32
+	0xd3ea84
+	0xd5b621
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:52:14,392 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x10bc20a
+	0x10bc4ab
+	0x10fde32
+	0x10dea84
+	0x10fb621
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:52:14,392 | ERROR | Failed to click Back Home: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x10bc20a
+	0x10bc4ab
+	0x10fde32
+	0x10dea84
+	0x10fb621
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:52:14,873 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc9c20a
+	0xc9c4ab
+	0xcdde32
+	0xcbea84
+	0xcdb621
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:52:14,873 | ERROR | Failed to click Back Home: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc9c20a
+	0xc9c4ab
+	0xcdde32
+	0xcbea84
+	0xcdb621
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:03,970 | INFO | Starting login process
+2026-03-10 21:53:03,974 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:53:04,116 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:53:04,160 | INFO | Starting login process
+2026-03-10 21:53:04,160 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:53:04,264 | INFO | Starting login process
+2026-03-10 21:53:04,264 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:53:04,306 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:53:04,400 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:53:04,934 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:53:05,227 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:53:05,248 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:53:05,268 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:53:05,330 | INFO | Adding product to cart
+2026-03-10 21:53:05,463 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:53:05,494 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:53:05,576 | INFO | Adding product to cart
+2026-03-10 21:53:05,601 | INFO | Adding product to cart
+2026-03-10 21:53:05,950 | INFO | Product added to cart
+2026-03-10 21:53:06,197 | INFO | Product added to cart
+2026-03-10 21:53:06,218 | INFO | Product added to cart
+2026-03-10 21:53:06,513 | INFO | Clicking checkout button
+2026-03-10 21:53:06,562 | INFO | Checkout button clicked
+2026-03-10 21:53:06,766 | INFO | Clicking checkout button
+2026-03-10 21:53:06,794 | INFO | Clicking checkout button
+2026-03-10 21:53:06,809 | INFO | Checkout button clicked
+2026-03-10 21:53:06,837 | INFO | Checkout button clicked
+2026-03-10 21:53:07,099 | INFO | Filling shipping details
+2026-03-10 21:53:07,099 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:53:07,265 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:53:07,343 | INFO | Filling shipping details
+2026-03-10 21:53:07,343 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:53:07,370 | INFO | Filling shipping details
+2026-03-10 21:53:07,370 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:53:07,381 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:53:07,481 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:53:07,521 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:53:07,525 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:53:07,600 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:53:07,632 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:53:07,641 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:53:07,740 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:53:07,783 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 21:53:07,800 | INFO | Submitting shipping details
+2026-03-10 21:53:07,800 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:53:07,890 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:53:07,933 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 21:53:08,028 | INFO | Submitting shipping details
+2026-03-10 21:53:08,029 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:53:08,074 | INFO | Submitting shipping details
+2026-03-10 21:53:08,074 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:53:09,001 | INFO | Downloading invoice PDF
+2026-03-10 21:53:09,001 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:53:09,159 | INFO | Clicking continue shopping
+2026-03-10 21:53:09,159 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:53:09,200 | INFO | Downloading invoice PDF
+2026-03-10 21:53:09,201 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:53:09,250 | INFO | Downloading invoice PDF
+2026-03-10 21:53:09,251 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:53:09,319 | INFO | Clicking Back Home button
+2026-03-10 21:53:09,319 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:53:09,327 | INFO | Clicking continue shopping
+2026-03-10 21:53:09,327 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:53:09,403 | INFO | Clicking continue shopping
+2026-03-10 21:53:09,403 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:53:09,573 | INFO | Clicking Back Home button
+2026-03-10 21:53:09,575 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:53:09,703 | INFO | Clicking Back Home button
+2026-03-10 21:53:09,704 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:53:18,784 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x1060d4e
+	0x107f895
+	0x10e52ec
+	0x10fb0d9
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:18,784 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x1060d4e
+	0x107f895
+	0x10e52ec
+	0x10fb0d9
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:21,342 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc40d4e
+	0xc5f895
+	0xcc52ec
+	0xcdb0d9
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:21,342 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc40d4e
+	0xc5f895
+	0xcc52ec
+	0xcdb0d9
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:22,096 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xcc0d4e
+	0xcdf895
+	0xd452ec
+	0xd5b0d9
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:53:22,096 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xcc0d4e
+	0xcdf895
+	0xd452ec
+	0xd5b0d9
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:29,239 | INFO | Starting login process
+2026-03-10 21:54:29,239 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:54:29,263 | INFO | Starting login process
+2026-03-10 21:54:29,264 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:54:29,375 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:54:29,393 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:54:29,419 | INFO | Starting login process
+2026-03-10 21:54:29,419 | INFO | Clicking element ('id', 'signin')
+2026-03-10 21:54:29,542 | INFO | Clicking element ('id', 'username')
+2026-03-10 21:54:30,282 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:54:30,306 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:54:30,370 | INFO | Clicking element ('id', 'password')
+2026-03-10 21:54:30,500 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:54:30,542 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:54:30,579 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 21:54:30,616 | INFO | Adding product to cart
+2026-03-10 21:54:30,659 | INFO | Adding product to cart
+2026-03-10 21:54:30,684 | INFO | Adding product to cart
+2026-03-10 21:54:31,247 | INFO | Product added to cart
+2026-03-10 21:54:31,313 | INFO | Product added to cart
+2026-03-10 21:54:31,340 | INFO | Product added to cart
+2026-03-10 21:54:31,816 | INFO | Clicking checkout button
+2026-03-10 21:54:31,855 | INFO | Checkout button clicked
+2026-03-10 21:54:31,886 | INFO | Clicking checkout button
+2026-03-10 21:54:31,924 | INFO | Checkout button clicked
+2026-03-10 21:54:31,924 | INFO | Clicking checkout button
+2026-03-10 21:54:31,960 | INFO | Checkout button clicked
+2026-03-10 21:54:32,390 | INFO | Filling shipping details
+2026-03-10 21:54:32,390 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 21:54:32,457 | INFO | Filling shipping details
+2026-03-10 21:54:32,457 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 21:54:32,493 | INFO | Filling shipping details
+2026-03-10 21:54:32,493 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 21:54:32,522 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:54:32,595 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:54:32,640 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 21:54:32,649 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 21:54:32,731 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 21:54:32,761 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 21:54:32,789 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 21:54:32,869 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 21:54:32,913 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 21:54:32,923 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 21:54:32,995 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 21:54:33,035 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 21:54:33,051 | INFO | Submitting shipping details
+2026-03-10 21:54:33,051 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:54:33,123 | INFO | Submitting shipping details
+2026-03-10 21:54:33,124 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:54:33,167 | INFO | Submitting shipping details
+2026-03-10 21:54:33,169 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 21:54:33,785 | INFO | Downloading invoice PDF
+2026-03-10 21:54:33,785 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:54:33,823 | INFO | Downloading invoice PDF
+2026-03-10 21:54:33,823 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:54:33,909 | INFO | Clicking continue shopping
+2026-03-10 21:54:33,909 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:54:33,951 | INFO | Clicking continue shopping
+2026-03-10 21:54:33,951 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:54:34,240 | INFO | Downloading invoice PDF
+2026-03-10 21:54:34,241 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 21:54:34,254 | INFO | Clicking Back Home button
+2026-03-10 21:54:34,254 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:54:34,349 | INFO | Clicking Back Home button
+2026-03-10 21:54:34,349 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:54:34,421 | INFO | Clicking continue shopping
+2026-03-10 21:54:34,421 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 21:54:34,614 | INFO | Clicking Back Home button
+2026-03-10 21:54:34,614 | INFO | Clicking element ('xpath', "//button[contains(text(),'Back Home')]")
+2026-03-10 21:54:45,783 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x1060d4e
+	0x107f895
+	0x10e52ec
+	0x10fb0d9
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:45,783 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1267dd3
+	0x1267e14
+	0x1071db0
+	0x1060d4e
+	0x107f895
+	0x10e52ec
+	0x10fb0d9
+	0x10de7d6
+	0x10b0049
+	0x10b0e04
+	0x14c6924
+	0x14c1bf7
+	0x14df5a0
+	0x1280f58
+	0x128891d
+	0x1270648
+	0x1270812
+	0x125a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:47,418 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc40d4e
+	0xc5f895
+	0xcc52ec
+	0xcdb0d9
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:47,418 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe47dd3
+	0xe47e14
+	0xc51db0
+	0xc40d4e
+	0xc5f895
+	0xcc52ec
+	0xcdb0d9
+	0xcbe7d6
+	0xc90049
+	0xc90e04
+	0x10a6924
+	0x10a1bf7
+	0x10bf5a0
+	0xe60f58
+	0xe6891d
+	0xe50648
+	0xe50812
+	0xe3a21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:48,808 | ERROR | Unable to click element ('xpath', "//button[contains(text(),'Back Home')]"): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xcc0d4e
+	0xcdf895
+	0xd452ec
+	0xd5b0d9
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 21:54:48,808 | ERROR | Failed to click Back Home: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.160); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xec7dd3
+	0xec7e14
+	0xcd1db0
+	0xcc0d4e
+	0xcdf895
+	0xd452ec
+	0xd5b0d9
+	0xd3e7d6
+	0xd10049
+	0xd10e04
+	0x1126924
+	0x1121bf7
+	0x113f5a0
+	0xee0f58
+	0xee891d
+	0xed0648
+	0xed0812
+	0xeba21a
+	0x75d45d49
+	0x771dd83b
+	0x771dd7c1
+
+2026-03-10 22:08:18,260 | INFO | Starting login process
+2026-03-10 22:08:18,262 | INFO | Clicking element ('id', 'signin')
+2026-03-10 22:08:18,412 | INFO | Clicking element ('id', 'username')
+2026-03-10 22:08:18,534 | INFO | Starting login process
+2026-03-10 22:08:18,535 | INFO | Clicking element ('id', 'signin')
+2026-03-10 22:08:18,629 | INFO | Starting login process
+2026-03-10 22:08:18,629 | INFO | Clicking element ('id', 'signin')
+2026-03-10 22:08:18,692 | INFO | Clicking element ('id', 'username')
+2026-03-10 22:08:18,786 | INFO | Clicking element ('id', 'username')
+2026-03-10 22:08:19,289 | INFO | Clicking element ('id', 'password')
+2026-03-10 22:08:19,476 | INFO | Clicking element ('id', 'password')
+2026-03-10 22:08:19,512 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 22:08:19,559 | INFO | Clicking element ('id', 'password')
+2026-03-10 22:08:19,714 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 22:08:19,782 | INFO | Clicking element ('id', 'login-btn')
+2026-03-10 22:08:20,158 | INFO | Adding product to cart
+2026-03-10 22:08:20,272 | INFO | Product added to cart
+2026-03-10 22:08:20,371 | INFO | Adding product to cart
+2026-03-10 22:08:20,435 | INFO | Adding product to cart
+2026-03-10 22:08:20,487 | INFO | Product added to cart
+2026-03-10 22:08:20,557 | INFO | Product added to cart
+2026-03-10 22:08:20,841 | INFO | Clicking checkout button
+2026-03-10 22:08:20,884 | INFO | Checkout button clicked
+2026-03-10 22:08:21,054 | INFO | Clicking checkout button
+2026-03-10 22:08:21,096 | INFO | Checkout button clicked
+2026-03-10 22:08:21,133 | INFO | Clicking checkout button
+2026-03-10 22:08:21,173 | INFO | Checkout button clicked
+2026-03-10 22:08:21,424 | INFO | Filling shipping details
+2026-03-10 22:08:21,424 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-10 22:08:21,611 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 22:08:21,635 | INFO | Filling shipping details
+2026-03-10 22:08:21,635 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-10 22:08:21,709 | INFO | Filling shipping details
+2026-03-10 22:08:21,709 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-10 22:08:21,736 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-10 22:08:21,812 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 22:08:21,871 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-10 22:08:21,887 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-10 22:08:21,946 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-10 22:08:21,997 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-10 22:08:22,015 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-10 22:08:22,107 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-10 22:08:22,158 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-10 22:08:22,181 | INFO | Submitting shipping details
+2026-03-10 22:08:22,181 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 22:08:22,246 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-10 22:08:22,278 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-10 22:08:22,378 | INFO | Submitting shipping details
+2026-03-10 22:08:22,378 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 22:08:22,410 | INFO | Submitting shipping details
+2026-03-10 22:08:22,410 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-10 22:08:22,860 | INFO | Downloading invoice PDF
+2026-03-10 22:08:22,860 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 22:08:22,985 | INFO | Clicking continue shopping
+2026-03-10 22:08:22,985 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 22:08:23,075 | INFO | Downloading invoice PDF
+2026-03-10 22:08:23,075 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 22:08:23,108 | INFO | Downloading invoice PDF
+2026-03-10 22:08:23,108 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-10 22:08:23,220 | INFO | Attempting to logout
+2026-03-10 22:08:23,220 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 22:08:23,225 | INFO | Clicking continue shopping
+2026-03-10 22:08:23,226 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 22:08:23,263 | INFO | Clicking continue shopping
+2026-03-10 22:08:23,263 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-10 22:08:23,557 | INFO | Attempting to logout
+2026-03-10 22:08:23,557 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 22:08:23,578 | INFO | Attempting to logout
+2026-03-10 22:08:23,578 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-10 22:08:23,758 | INFO | Logout successful
+2026-03-10 22:08:24,063 | INFO | Logout successful
+2026-03-10 22:08:24,076 | INFO | Logout successful
+2026-03-11 09:34:49,524 | INFO | Starting login process
+2026-03-11 09:34:49,526 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:34:49,683 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:34:50,533 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:34:50,753 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:34:51,083 | INFO | Starting login process
+2026-03-11 09:34:51,083 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:34:51,213 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:34:51,404 | INFO | Adding product to cart
+2026-03-11 09:34:51,524 | INFO | Product added to cart
+2026-03-11 09:34:51,983 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:34:52,109 | INFO | Clicking checkout button
+2026-03-11 09:34:52,151 | INFO | Checkout button clicked
+2026-03-11 09:34:52,200 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:34:52,685 | INFO | Filling shipping details
+2026-03-11 09:34:52,685 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 09:34:52,833 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:34:52,840 | INFO | Adding product to cart
+2026-03-11 09:34:52,940 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 09:34:52,943 | INFO | Product added to cart
+2026-03-11 09:34:53,079 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 09:34:53,212 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 09:34:53,327 | INFO | Submitting shipping details
+2026-03-11 09:34:53,327 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:34:53,514 | INFO | Clicking checkout button
+2026-03-11 09:34:53,556 | INFO | Checkout button clicked
+2026-03-11 09:34:54,088 | INFO | Filling shipping details
+2026-03-11 09:34:54,088 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 09:34:54,224 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:34:54,332 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 09:34:54,463 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 09:34:54,499 | INFO | Downloading invoice PDF
+2026-03-11 09:34:54,499 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:34:54,576 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 09:34:54,621 | INFO | Clicking continue shopping
+2026-03-11 09:34:54,621 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:34:54,693 | INFO | Submitting shipping details
+2026-03-11 09:34:54,693 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:34:54,783 | INFO | Attempting to logout
+2026-03-11 09:34:54,783 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:34:54,980 | INFO | Logout successful
+2026-03-11 09:34:55,858 | INFO | Downloading invoice PDF
+2026-03-11 09:34:55,858 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:34:55,956 | INFO | Clicking continue shopping
+2026-03-11 09:34:55,956 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:34:56,115 | INFO | Attempting to logout
+2026-03-11 09:34:56,115 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:34:56,328 | INFO | Logout successful
+2026-03-11 09:35:04,735 | INFO | Starting login process
+2026-03-11 09:35:04,736 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:35:04,852 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:35:05,600 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:35:05,804 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:35:06,446 | INFO | Adding product to cart
+2026-03-11 09:35:06,545 | INFO | Product added to cart
+2026-03-11 09:35:07,136 | INFO | Clicking checkout button
+2026-03-11 09:35:07,169 | INFO | Checkout button clicked
+2026-03-11 09:35:07,699 | INFO | Filling shipping details
+2026-03-11 09:35:07,699 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 09:35:07,826 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:35:07,938 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 09:35:08,063 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 09:35:08,178 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 09:35:08,311 | INFO | Submitting shipping details
+2026-03-11 09:35:08,312 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:35:08,953 | INFO | Downloading invoice PDF
+2026-03-11 09:35:08,953 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:35:09,057 | INFO | Clicking continue shopping
+2026-03-11 09:35:09,057 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:35:09,210 | INFO | Attempting to logout
+2026-03-11 09:35:09,210 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:35:09,392 | INFO | Logout successful
+2026-03-11 09:35:34,492 | INFO | Starting login process
+2026-03-11 09:35:34,492 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:35:34,616 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:35:34,937 | INFO | Starting login process
+2026-03-11 09:35:34,939 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:35:35,085 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:35:35,382 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:35:35,595 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:35:35,859 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:35:36,074 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:35:36,243 | INFO | Adding product to cart
+2026-03-11 09:35:36,345 | INFO | Product added to cart
+2026-03-11 09:35:36,722 | INFO | Adding product to cart
+2026-03-11 09:35:36,861 | INFO | Product added to cart
+2026-03-11 09:35:36,927 | INFO | Clicking checkout button
+2026-03-11 09:35:36,968 | INFO | Checkout button clicked
+2026-03-11 09:35:37,434 | INFO | Clicking checkout button
+2026-03-11 09:35:37,473 | INFO | Checkout button clicked
+2026-03-11 09:35:37,502 | INFO | Filling shipping details
+2026-03-11 09:35:37,502 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 09:35:37,638 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:35:37,750 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 09:35:37,870 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 09:35:37,980 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 09:35:38,004 | INFO | Filling shipping details
+2026-03-11 09:35:38,004 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 09:35:38,104 | INFO | Submitting shipping details
+2026-03-11 09:35:38,104 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:35:38,143 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:35:38,232 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 09:35:38,325 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 09:35:38,404 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 09:35:38,487 | INFO | Submitting shipping details
+2026-03-11 09:35:38,487 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:35:39,300 | INFO | Downloading invoice PDF
+2026-03-11 09:35:39,300 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:35:39,535 | INFO | Clicking continue shopping
+2026-03-11 09:35:39,535 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:35:39,647 | INFO | Downloading invoice PDF
+2026-03-11 09:35:39,647 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:35:39,731 | INFO | Attempting to logout
+2026-03-11 09:35:39,731 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:35:39,818 | INFO | Clicking continue shopping
+2026-03-11 09:35:39,818 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:35:40,106 | INFO | Logout successful
+2026-03-11 09:35:40,325 | INFO | Attempting to logout
+2026-03-11 09:35:40,325 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:35:40,500 | INFO | Logout successful
+2026-03-11 09:35:43,464 | INFO | Starting login process
+2026-03-11 09:35:43,464 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:35:43,581 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:35:44,328 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:35:44,532 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:35:45,164 | INFO | Adding product to cart
+2026-03-11 09:35:45,305 | INFO | Product added to cart
+2026-03-11 09:35:45,862 | INFO | Clicking checkout button
+2026-03-11 09:35:45,901 | INFO | Checkout button clicked
+2026-03-11 09:35:46,435 | INFO | Filling shipping details
+2026-03-11 09:35:46,435 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 09:35:46,562 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:35:46,674 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 09:35:46,789 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 09:35:46,899 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 09:35:47,026 | INFO | Submitting shipping details
+2026-03-11 09:35:47,026 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:35:48,195 | INFO | Downloading invoice PDF
+2026-03-11 09:35:48,195 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:35:48,308 | INFO | Clicking continue shopping
+2026-03-11 09:35:48,308 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:35:48,524 | INFO | Attempting to logout
+2026-03-11 09:35:48,524 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:35:48,691 | INFO | Logout successful
+2026-03-11 09:36:16,539 | INFO | Starting login process
+2026-03-11 09:36:16,540 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:36:16,686 | INFO | Starting login process
+2026-03-11 09:36:16,686 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:36:16,741 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:36:16,762 | INFO | Starting login process
+2026-03-11 09:36:16,762 | INFO | Clicking element ('id', 'signin')
+2026-03-11 09:36:16,809 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:36:16,873 | INFO | Clicking element ('id', 'username')
+2026-03-11 09:36:17,532 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:36:17,555 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:36:17,651 | INFO | Clicking element ('id', 'password')
+2026-03-11 09:36:17,729 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:36:17,757 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:36:17,830 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 09:36:18,360 | INFO | Adding product to cart
+2026-03-11 09:36:18,392 | INFO | Adding product to cart
+2026-03-11 09:36:18,448 | INFO | Product added to cart
+2026-03-11 09:36:18,456 | INFO | Adding product to cart
+2026-03-11 09:36:18,494 | INFO | Product added to cart
+2026-03-11 09:36:18,582 | INFO | Product added to cart
+2026-03-11 09:36:19,009 | INFO | Clicking checkout button
+2026-03-11 09:36:19,044 | INFO | Checkout button clicked
+2026-03-11 09:36:19,062 | INFO | Clicking checkout button
+2026-03-11 09:36:19,093 | INFO | Checkout button clicked
+2026-03-11 09:36:19,157 | INFO | Clicking checkout button
+2026-03-11 09:36:19,189 | INFO | Checkout button clicked
+2026-03-11 09:36:19,570 | INFO | Filling shipping details
+2026-03-11 09:36:19,570 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 09:36:19,623 | INFO | Filling shipping details
+2026-03-11 09:36:19,623 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 09:36:19,718 | INFO | Filling shipping details
+2026-03-11 09:36:19,718 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 09:36:19,734 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:36:19,735 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:36:19,837 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 09:36:19,838 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 09:36:19,841 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 09:36:19,933 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 09:36:19,968 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 09:36:19,975 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 09:36:20,049 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 09:36:20,067 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 09:36:20,072 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 09:36:20,149 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 09:36:20,171 | INFO | Submitting shipping details
+2026-03-11 09:36:20,172 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:36:20,181 | INFO | Submitting shipping details
+2026-03-11 09:36:20,181 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:36:20,266 | INFO | Submitting shipping details
+2026-03-11 09:36:20,266 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 09:36:21,345 | INFO | Downloading invoice PDF
+2026-03-11 09:36:21,345 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:36:21,345 | INFO | Downloading invoice PDF
+2026-03-11 09:36:21,345 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:36:21,404 | INFO | Downloading invoice PDF
+2026-03-11 09:36:21,404 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 09:36:21,456 | INFO | Clicking continue shopping
+2026-03-11 09:36:21,456 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:36:21,457 | INFO | Clicking continue shopping
+2026-03-11 09:36:21,457 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:36:21,508 | INFO | Clicking continue shopping
+2026-03-11 09:36:21,508 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 09:36:21,619 | INFO | Attempting to logout
+2026-03-11 09:36:21,619 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:36:21,636 | INFO | Attempting to logout
+2026-03-11 09:36:21,636 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:36:21,988 | INFO | Attempting to logout
+2026-03-11 09:36:21,988 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 09:36:22,114 | INFO | Logout successful
+2026-03-11 09:36:22,216 | INFO | Logout successful
+2026-03-11 09:36:22,252 | INFO | Logout successful
+2026-03-11 10:12:04,220 | INFO | Starting login process
+2026-03-11 10:12:04,221 | INFO | Clicking element ('id', 'signin')
+2026-03-11 10:12:04,317 | INFO | Starting login process
+2026-03-11 10:12:04,317 | INFO | Clicking element ('id', 'signin')
+2026-03-11 10:12:04,320 | INFO | Starting login process
+2026-03-11 10:12:04,320 | INFO | Clicking element ('id', 'signin')
+2026-03-11 10:12:04,439 | INFO | Clicking element ('id', 'username')
+2026-03-11 10:12:04,440 | INFO | Clicking element ('id', 'username')
+2026-03-11 10:12:04,440 | INFO | Clicking element ('id', 'username')
+2026-03-11 10:12:05,124 | INFO | Clicking element ('id', 'password')
+2026-03-11 10:12:05,134 | INFO | Clicking element ('id', 'password')
+2026-03-11 10:12:05,307 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 10:12:05,329 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 10:12:05,329 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 10:12:07,932 | INFO | Adding product to cart
+2026-03-11 10:12:07,957 | INFO | Adding product to cart
+2026-03-11 10:12:07,957 | INFO | Adding product to cart
+2026-03-11 10:12:07,991 | INFO | Product added to cart
+2026-03-11 10:12:08,034 | INFO | Product added to cart
+2026-03-11 10:12:08,035 | INFO | Product added to cart
+2026-03-11 10:12:10,537 | INFO | Clicking checkout button
+2026-03-11 10:12:10,559 | INFO | Checkout button clicked
+2026-03-11 10:12:10,574 | INFO | Clicking checkout button
+2026-03-11 10:12:10,589 | INFO | Clicking checkout button
+2026-03-11 10:12:10,596 | INFO | Checkout button clicked
+2026-03-11 10:12:10,611 | INFO | Checkout button clicked
+2026-03-11 10:12:13,077 | INFO | Filling shipping details
+2026-03-11 10:12:13,077 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 10:12:13,116 | INFO | Filling shipping details
+2026-03-11 10:12:13,116 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 10:12:13,130 | INFO | Filling shipping details
+2026-03-11 10:12:13,130 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 10:12:13,186 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 10:12:13,207 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 10:12:13,228 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 10:12:13,277 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 10:12:13,286 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 10:12:13,309 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 10:12:13,361 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 10:12:13,370 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 10:12:13,399 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 10:12:13,449 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 10:12:13,459 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 10:12:13,482 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 10:12:13,544 | INFO | Submitting shipping details
+2026-03-11 10:12:13,544 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 10:12:13,560 | INFO | Submitting shipping details
+2026-03-11 10:12:13,560 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 10:12:13,582 | INFO | Submitting shipping details
+2026-03-11 10:12:13,582 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 10:12:15,654 | INFO | Downloading invoice PDF
+2026-03-11 10:12:15,654 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 10:12:15,671 | INFO | Downloading invoice PDF
+2026-03-11 10:12:15,671 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 10:12:15,685 | INFO | Downloading invoice PDF
+2026-03-11 10:12:15,685 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 10:12:15,728 | INFO | Clicking continue shopping
+2026-03-11 10:12:15,728 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 10:12:15,777 | INFO | Clicking continue shopping
+2026-03-11 10:12:15,777 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 10:12:15,798 | INFO | Clicking continue shopping
+2026-03-11 10:12:15,798 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 10:12:18,017 | INFO | Attempting to logout
+2026-03-11 10:12:18,017 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 10:12:18,070 | INFO | Logout successful
+2026-03-11 10:12:18,438 | INFO | Attempting to logout
+2026-03-11 10:12:18,438 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 10:12:18,448 | INFO | Attempting to logout
+2026-03-11 10:12:18,448 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 10:12:18,510 | INFO | Logout successful
+2026-03-11 10:12:18,529 | INFO | Logout successful
+2026-03-11 11:14:27,124 | INFO | Starting login process
+2026-03-11 11:14:27,124 | INFO | Clicking element ('id', 'signin')
+2026-03-11 11:14:27,349 | INFO | Clicking element ('id', 'username')
+2026-03-11 11:14:27,446 | INFO | Starting login process
+2026-03-11 11:14:27,446 | INFO | Clicking element ('id', 'signin')
+2026-03-11 11:14:27,522 | INFO | Starting login process
+2026-03-11 11:14:27,522 | INFO | Clicking element ('id', 'signin')
+2026-03-11 11:14:27,561 | INFO | Clicking element ('id', 'username')
+2026-03-11 11:14:27,654 | INFO | Clicking element ('id', 'username')
+2026-03-11 11:14:28,103 | INFO | Clicking element ('id', 'password')
+2026-03-11 11:14:28,307 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 11:14:28,311 | INFO | Clicking element ('id', 'password')
+2026-03-11 11:14:28,410 | INFO | Clicking element ('id', 'password')
+2026-03-11 11:14:28,526 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 11:14:28,588 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 11:14:30,969 | INFO | Adding product to cart
+2026-03-11 11:14:31,043 | INFO | Product added to cart
+2026-03-11 11:14:31,142 | INFO | Adding product to cart
+2026-03-11 11:14:31,214 | INFO | Adding product to cart
+2026-03-11 11:14:31,239 | INFO | Product added to cart
+2026-03-11 11:14:31,312 | INFO | Product added to cart
+2026-03-11 11:14:33,614 | INFO | Clicking checkout button
+2026-03-11 11:14:33,645 | INFO | Checkout button clicked
+2026-03-11 11:14:33,786 | INFO | Clicking checkout button
+2026-03-11 11:14:33,809 | INFO | Checkout button clicked
+2026-03-11 11:14:33,856 | INFO | Clicking checkout button
+2026-03-11 11:14:33,879 | INFO | Checkout button clicked
+2026-03-11 11:14:36,171 | INFO | Filling shipping details
+2026-03-11 11:14:36,171 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 11:14:36,317 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 11:14:36,372 | INFO | Filling shipping details
+2026-03-11 11:14:36,372 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 11:14:36,387 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 11:14:36,485 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 11:14:36,580 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 11:14:36,580 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 11:14:36,672 | INFO | Submitting shipping details
+2026-03-11 11:14:36,672 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 11:14:36,685 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 11:14:36,798 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 11:14:36,899 | INFO | Submitting shipping details
+2026-03-11 11:14:36,899 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 11:14:36,909 | INFO | Filling shipping details
+2026-03-11 11:14:36,909 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 11:14:37,018 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 11:14:37,105 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 11:14:37,236 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 11:14:37,336 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 11:14:37,418 | INFO | Submitting shipping details
+2026-03-11 11:14:37,418 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 11:14:38,874 | INFO | Downloading invoice PDF
+2026-03-11 11:14:38,874 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 11:14:39,033 | INFO | Downloading invoice PDF
+2026-03-11 11:14:39,033 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 11:14:39,084 | INFO | Clicking continue shopping
+2026-03-11 11:14:39,084 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 11:14:39,181 | INFO | Clicking continue shopping
+2026-03-11 11:14:39,181 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 11:14:39,533 | INFO | Downloading invoice PDF
+2026-03-11 11:14:39,534 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 11:14:39,734 | INFO | Clicking continue shopping
+2026-03-11 11:14:39,734 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 11:14:41,266 | INFO | Attempting to logout
+2026-03-11 11:14:41,266 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 11:14:41,340 | INFO | Logout successful
+2026-03-11 11:14:41,416 | INFO | Attempting to logout
+2026-03-11 11:14:41,416 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 11:14:41,481 | INFO | Logout successful
+2026-03-11 11:14:41,987 | INFO | Attempting to logout
+2026-03-11 11:14:41,987 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 11:14:42,049 | INFO | Logout successful
+2026-03-11 12:12:53,787 | INFO | Starting login process
+2026-03-11 12:12:53,788 | INFO | Clicking element ('id', 'signin')
+2026-03-11 12:12:59,387 | INFO | Starting login process
+2026-03-11 12:12:59,387 | INFO | Clicking element ('id', 'signin')
+2026-03-11 12:12:59,528 | INFO | Clicking element ('id', 'username')
+2026-03-11 12:13:00,201 | INFO | Clicking element ('id', 'password')
+2026-03-11 12:13:00,310 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 12:13:00,675 | INFO | Starting login process
+2026-03-11 12:13:00,676 | INFO | Clicking element ('id', 'signin')
+2026-03-11 12:13:00,785 | INFO | Clicking element ('id', 'username')
+2026-03-11 12:13:00,792 | INFO | Clicking element ('id', 'username')
+2026-03-11 12:13:01,443 | INFO | Clicking element ('id', 'password')
+2026-03-11 12:13:01,595 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 12:13:01,982 | INFO | Clicking element ('id', 'password')
+2026-03-11 12:13:02,161 | INFO | Clicking element ('id', 'login-btn')
+2026-03-11 12:13:02,895 | INFO | Adding product to cart
+2026-03-11 12:13:02,959 | INFO | Product added to cart
+2026-03-11 12:13:04,704 | INFO | Adding product to cart
+2026-03-11 12:13:04,766 | INFO | Adding product to cart
+2026-03-11 12:13:04,780 | INFO | Product added to cart
+2026-03-11 12:13:04,833 | INFO | Product added to cart
+2026-03-11 12:13:05,514 | INFO | Clicking checkout button
+2026-03-11 12:13:05,537 | INFO | Checkout button clicked
+2026-03-11 12:13:07,338 | INFO | Clicking checkout button
+2026-03-11 12:13:07,363 | INFO | Checkout button clicked
+2026-03-11 12:13:07,380 | INFO | Clicking checkout button
+2026-03-11 12:13:07,401 | INFO | Checkout button clicked
+2026-03-11 12:13:09,068 | INFO | Filling shipping details
+2026-03-11 12:13:09,068 | INFO | Typing 'srinu' in ('id', 'firstNameInput')
+2026-03-11 12:13:09,180 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 12:13:09,249 | INFO | Typing 'VIJAYAWADA' in ('id', 'addressLine1Input')
+2026-03-11 12:13:09,321 | INFO | Typing 'TS' in ('id', 'provinceInput')
+2026-03-11 12:13:09,387 | INFO | Typing '521185' in ('id', 'postCodeInput')
+2026-03-11 12:13:09,455 | INFO | Submitting shipping details
+2026-03-11 12:13:09,455 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 12:13:10,427 | INFO | Filling shipping details
+2026-03-11 12:13:10,427 | INFO | Typing 'Hari' in ('id', 'firstNameInput')
+2026-03-11 12:13:10,512 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 12:13:10,572 | INFO | Typing 'NELLORE' in ('id', 'addressLine1Input')
+2026-03-11 12:13:10,633 | INFO | Typing 'TN' in ('id', 'provinceInput')
+2026-03-11 12:13:10,697 | INFO | Typing '600062' in ('id', 'postCodeInput')
+2026-03-11 12:13:10,756 | INFO | Submitting shipping details
+2026-03-11 12:13:10,757 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 12:13:10,896 | INFO | Filling shipping details
+2026-03-11 12:13:10,896 | INFO | Typing 'Ramya' in ('id', 'firstNameInput')
+2026-03-11 12:13:10,975 | INFO | Typing 'T' in ('id', 'lastNameInput')
+2026-03-11 12:13:11,082 | INFO | Typing 'NANDIGAMA' in ('id', 'addressLine1Input')
+2026-03-11 12:13:11,183 | INFO | Typing 'AP' in ('id', 'provinceInput')
+2026-03-11 12:13:11,261 | INFO | Typing '521183' in ('id', 'postCodeInput')
+2026-03-11 12:13:11,361 | INFO | Submitting shipping details
+2026-03-11 12:13:11,361 | INFO | Clicking element ('id', 'checkout-shipping-continue')
+2026-03-11 12:13:11,549 | INFO | Downloading invoice PDF
+2026-03-11 12:13:11,549 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 12:13:11,622 | INFO | Clicking continue shopping
+2026-03-11 12:13:11,622 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 12:13:12,831 | INFO | Downloading invoice PDF
+2026-03-11 12:13:12,831 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 12:13:12,893 | INFO | Clicking continue shopping
+2026-03-11 12:13:12,893 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 12:13:13,445 | INFO | Downloading invoice PDF
+2026-03-11 12:13:13,445 | INFO | Clicking element ('xpath', "//a[contains(text(),'Download')]")
+2026-03-11 12:13:13,509 | INFO | Clicking continue shopping
+2026-03-11 12:13:13,509 | INFO | Clicking element ('xpath', "//button[contains(text(),'Continue Shopping')]")
+2026-03-11 12:13:13,724 | INFO | Attempting to logout
+2026-03-11 12:13:13,724 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 12:13:13,819 | INFO | Logout successful
+2026-03-11 12:13:15,066 | INFO | Attempting to logout
+2026-03-11 12:13:15,066 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 12:13:15,124 | INFO | Logout successful
+2026-03-11 12:13:15,627 | INFO | Attempting to logout
+2026-03-11 12:13:15,627 | INFO | Clicking element ('xpath', "//span[text()='Logout']")
+2026-03-11 12:13:15,681 | INFO | Logout successful

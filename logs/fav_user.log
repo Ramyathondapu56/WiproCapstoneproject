@@ -1,0 +1,174 @@
+2026-03-10 21:17:06,887 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:17:06,887 | INFO | Step 1: Login
+2026-03-10 21:17:08,544 | INFO | Login successful
+2026-03-10 21:17:08,545 | INFO | Step 2: Add product to cart
+2026-03-10 21:17:09,263 | INFO | Product successfully added to cart
+2026-03-10 21:17:09,263 | INFO | Step 3: Checkout
+2026-03-10 21:17:09,809 | INFO | Shipping page loaded
+2026-03-10 21:17:09,809 | INFO | Step 4: Fill shipping details
+2026-03-10 21:17:10,523 | INFO | Shipping details submitted
+2026-03-10 21:17:10,523 | INFO | Step 5: Verify order confirmation
+2026-03-10 21:17:11,056 | INFO | Order confirmation verified
+2026-03-10 21:17:11,132 | INFO | Invoice downloaded
+2026-03-10 21:17:11,319 | INFO | Returned to products page
+2026-03-10 21:17:11,321 | INFO | Step 6: Logout
+2026-03-10 21:17:11,689 | INFO | Workflow completed successfully for user: fav_user
+2026-03-10 21:46:42,196 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:46:42,205 | INFO | Step 1: Login
+2026-03-10 21:48:06,093 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:48:06,093 | INFO | Step 1: Login
+2026-03-10 21:48:07,372 | INFO | Login successful
+2026-03-10 21:48:07,372 | INFO | Step 2: Add product to cart
+2026-03-10 21:48:08,610 | INFO | Product successfully added to cart
+2026-03-10 21:48:08,611 | INFO | Step 3: Checkout
+2026-03-10 21:48:09,202 | INFO | Shipping page loaded
+2026-03-10 21:48:09,202 | INFO | Step 4: Fill shipping details
+2026-03-10 21:48:09,972 | INFO | Shipping details submitted
+2026-03-10 21:48:09,972 | INFO | Step 5: Verify order confirmation
+2026-03-10 21:48:10,501 | INFO | Order confirmation verified
+2026-03-10 21:48:10,619 | INFO | Invoice downloaded
+2026-03-10 21:48:10,959 | INFO | Returned to products page
+2026-03-10 21:51:54,306 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:51:54,308 | INFO | Step 1: Login
+2026-03-10 21:51:55,541 | INFO | Login successful
+2026-03-10 21:51:55,541 | INFO | Step 2: Add product to cart
+2026-03-10 21:51:56,745 | INFO | Product successfully added to cart
+2026-03-10 21:51:56,745 | INFO | Step 3: Checkout
+2026-03-10 21:51:57,323 | INFO | Shipping page loaded
+2026-03-10 21:51:57,323 | INFO | Step 4: Fill shipping details
+2026-03-10 21:51:58,118 | INFO | Shipping details submitted
+2026-03-10 21:51:58,118 | INFO | Step 5: Verify order confirmation
+2026-03-10 21:51:58,668 | INFO | Order confirmation verified
+2026-03-10 21:51:58,791 | INFO | Invoice downloaded
+2026-03-10 21:51:59,415 | INFO | Returned to products page
+2026-03-10 21:53:04,261 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:53:04,262 | INFO | Step 1: Login
+2026-03-10 21:53:05,601 | INFO | Login successful
+2026-03-10 21:53:05,601 | INFO | Step 2: Add product to cart
+2026-03-10 21:53:06,794 | INFO | Product successfully added to cart
+2026-03-10 21:53:06,794 | INFO | Step 3: Checkout
+2026-03-10 21:53:07,370 | INFO | Shipping page loaded
+2026-03-10 21:53:07,370 | INFO | Step 4: Fill shipping details
+2026-03-10 21:53:08,197 | INFO | Shipping details submitted
+2026-03-10 21:53:08,197 | INFO | Step 5: Verify order confirmation
+2026-03-10 21:53:09,250 | INFO | Order confirmation verified
+2026-03-10 21:53:09,403 | INFO | Invoice downloaded
+2026-03-10 21:53:09,703 | INFO | Returned to products page
+2026-03-10 21:54:29,260 | INFO | Starting workflow for user: fav_user
+2026-03-10 21:54:29,261 | INFO | Step 1: Login
+2026-03-10 21:54:30,659 | INFO | Login successful
+2026-03-10 21:54:30,659 | INFO | Step 2: Add product to cart
+2026-03-10 21:54:31,886 | INFO | Product successfully added to cart
+2026-03-10 21:54:31,886 | INFO | Step 3: Checkout
+2026-03-10 21:54:32,456 | INFO | Shipping page loaded
+2026-03-10 21:54:32,457 | INFO | Step 4: Fill shipping details
+2026-03-10 21:54:33,245 | INFO | Shipping details submitted
+2026-03-10 21:54:33,245 | INFO | Step 5: Verify order confirmation
+2026-03-10 21:54:33,785 | INFO | Order confirmation verified
+2026-03-10 21:54:33,908 | INFO | Invoice downloaded
+2026-03-10 21:54:34,254 | INFO | Returned to products page
+2026-03-10 22:08:18,257 | INFO | Starting workflow for user: fav_user
+2026-03-10 22:08:18,259 | INFO | Step 1: Login
+2026-03-10 22:08:20,158 | INFO | Login successful
+2026-03-10 22:08:20,158 | INFO | Step 2: Add product to cart
+2026-03-10 22:08:20,840 | INFO | Product successfully added to cart
+2026-03-10 22:08:20,841 | INFO | Step 3: Checkout
+2026-03-10 22:08:21,423 | INFO | Shipping page loaded
+2026-03-10 22:08:21,423 | INFO | Step 4: Fill shipping details
+2026-03-10 22:08:22,316 | INFO | Shipping details submitted
+2026-03-10 22:08:22,316 | INFO | Step 5: Verify order confirmation
+2026-03-10 22:08:22,860 | INFO | Order confirmation verified
+2026-03-10 22:08:22,985 | INFO | Invoice downloaded
+2026-03-10 22:08:23,220 | INFO | Returned to products page
+2026-03-10 22:08:23,220 | INFO | Step 6: Logout
+2026-03-10 22:08:23,821 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 09:35:04,733 | INFO | Starting workflow for user: fav_user
+2026-03-11 09:35:04,735 | INFO | Step 1: Login
+2026-03-11 09:35:06,445 | INFO | Login successful
+2026-03-11 09:35:06,445 | INFO | Step 2: Add product to cart
+2026-03-11 09:35:07,136 | INFO | Product successfully added to cart
+2026-03-11 09:35:07,136 | INFO | Step 3: Checkout
+2026-03-11 09:35:07,699 | INFO | Shipping page loaded
+2026-03-11 09:35:07,699 | INFO | Step 4: Fill shipping details
+2026-03-11 09:35:08,419 | INFO | Shipping details submitted
+2026-03-11 09:35:08,419 | INFO | Step 5: Verify order confirmation
+2026-03-11 09:35:08,952 | INFO | Order confirmation verified
+2026-03-11 09:35:09,057 | INFO | Invoice downloaded
+2026-03-11 09:35:09,209 | INFO | Returned to products page
+2026-03-11 09:35:09,210 | INFO | Step 6: Logout
+2026-03-11 09:35:09,419 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 09:35:43,463 | INFO | Starting workflow for user: fav_user
+2026-03-11 09:35:43,463 | INFO | Step 1: Login
+2026-03-11 09:35:45,163 | INFO | Login successful
+2026-03-11 09:35:45,163 | INFO | Step 2: Add product to cart
+2026-03-11 09:35:45,862 | INFO | Product successfully added to cart
+2026-03-11 09:35:45,862 | INFO | Step 3: Checkout
+2026-03-11 09:35:46,434 | INFO | Shipping page loaded
+2026-03-11 09:35:46,435 | INFO | Step 4: Fill shipping details
+2026-03-11 09:35:47,135 | INFO | Shipping details submitted
+2026-03-11 09:35:47,135 | INFO | Step 5: Verify order confirmation
+2026-03-11 09:35:48,194 | INFO | Order confirmation verified
+2026-03-11 09:35:48,307 | INFO | Invoice downloaded
+2026-03-11 09:35:48,524 | INFO | Returned to products page
+2026-03-11 09:35:48,524 | INFO | Step 6: Logout
+2026-03-11 09:35:48,710 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 09:36:16,759 | INFO | Starting workflow for user: fav_user
+2026-03-11 09:36:16,761 | INFO | Step 1: Login
+2026-03-11 09:36:18,456 | INFO | Login successful
+2026-03-11 09:36:18,456 | INFO | Step 2: Add product to cart
+2026-03-11 09:36:19,157 | INFO | Product successfully added to cart
+2026-03-11 09:36:19,157 | INFO | Step 3: Checkout
+2026-03-11 09:36:19,718 | INFO | Shipping page loaded
+2026-03-11 09:36:19,718 | INFO | Step 4: Fill shipping details
+2026-03-11 09:36:20,367 | INFO | Shipping details submitted
+2026-03-11 09:36:20,367 | INFO | Step 5: Verify order confirmation
+2026-03-11 09:36:21,403 | INFO | Order confirmation verified
+2026-03-11 09:36:21,507 | INFO | Invoice downloaded
+2026-03-11 09:36:21,988 | INFO | Returned to products page
+2026-03-11 09:36:21,988 | INFO | Step 6: Logout
+2026-03-11 09:36:22,299 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 10:12:04,315 | INFO | Starting workflow for user: fav_user
+2026-03-11 10:12:04,316 | INFO | Step 1: Login
+2026-03-11 10:12:05,956 | INFO | Login successful
+2026-03-11 10:12:07,957 | INFO | Step 2: Add product to cart
+2026-03-11 10:12:08,572 | INFO | Product successfully added to cart
+2026-03-11 10:12:10,574 | INFO | Step 3: Checkout
+2026-03-11 10:12:11,115 | INFO | Shipping page loaded
+2026-03-11 10:12:13,116 | INFO | Step 4: Fill shipping details
+2026-03-11 10:12:13,654 | INFO | Shipping details submitted
+2026-03-11 10:12:15,655 | INFO | Step 5: Verify order confirmation
+2026-03-11 10:12:15,671 | INFO | Order confirmation verified
+2026-03-11 10:12:15,776 | INFO | Invoice downloaded
+2026-03-11 10:12:16,447 | INFO | Returned to products page
+2026-03-11 10:12:18,448 | INFO | Step 6: Logout
+2026-03-11 10:12:18,556 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 11:14:27,122 | INFO | Starting workflow for user: fav_user
+2026-03-11 11:14:27,123 | INFO | Step 1: Login
+2026-03-11 11:14:28,968 | INFO | Login successful
+2026-03-11 11:14:30,969 | INFO | Step 2: Add product to cart
+2026-03-11 11:14:31,613 | INFO | Product successfully added to cart
+2026-03-11 11:14:33,614 | INFO | Step 3: Checkout
+2026-03-11 11:14:34,170 | INFO | Shipping page loaded
+2026-03-11 11:14:36,171 | INFO | Step 4: Fill shipping details
+2026-03-11 11:14:36,817 | INFO | Shipping details submitted
+2026-03-11 11:14:38,818 | INFO | Step 5: Verify order confirmation
+2026-03-11 11:14:38,873 | INFO | Order confirmation verified
+2026-03-11 11:14:39,084 | INFO | Invoice downloaded
+2026-03-11 11:14:39,265 | INFO | Returned to products page
+2026-03-11 11:14:41,266 | INFO | Step 6: Logout
+2026-03-11 11:14:41,352 | INFO | Workflow completed successfully for user: fav_user
+2026-03-11 12:13:00,673 | INFO | Starting workflow for user: fav_user
+2026-03-11 12:13:00,674 | INFO | Step 1: Login
+2026-03-11 12:13:02,765 | INFO | Login successful
+2026-03-11 12:13:04,766 | INFO | Step 2: Add product to cart
+2026-03-11 12:13:05,379 | INFO | Product successfully added to cart
+2026-03-11 12:13:07,380 | INFO | Step 3: Checkout
+2026-03-11 12:13:08,426 | INFO | Shipping page loaded
+2026-03-11 12:13:10,427 | INFO | Step 4: Fill shipping details
+2026-03-11 12:13:10,816 | INFO | Shipping details submitted
+2026-03-11 12:13:12,816 | INFO | Step 5: Verify order confirmation
+2026-03-11 12:13:12,831 | INFO | Order confirmation verified
+2026-03-11 12:13:12,893 | INFO | Invoice downloaded
+2026-03-11 12:13:13,065 | INFO | Returned to products page
+2026-03-11 12:13:15,066 | INFO | Step 6: Logout
+2026-03-11 12:13:15,135 | INFO | Workflow completed successfully for user: fav_user
